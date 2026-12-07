@@ -1,0 +1,19 @@
+{
+  "name": "Chroniken des Wissens – Die Lernakademie",
+  "short_name": "Wissensarchiv",
+  "description": "Offlinefähige Mathematik-Lernplattform im Chroniken-Stil",
+  "lang": "de",
+  "start_url": "./#home",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0c1e19",
+  "theme_color": "#10251e",
+  "icons": [
+    {
+      "src": "assets/emblem.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
