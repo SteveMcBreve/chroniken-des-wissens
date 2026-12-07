@@ -1,8 +1,15 @@
 # Chroniken des Wissens – Die Lernakademie
 
-**Version 0.1.0**
+**Version 0.1.1**
 
 Eine kostenlose Lernplattform im Stil von „Chroniken der Drachen“ – unabhängig von der D&D-Website.
+
+## Design 0.1.1
+- Jugendlicher Dark-Mode mit Violett, Mint und Koralle, großen Touch-Zielen und responsiven Karten
+- Alltagsbezogene Startseite mit Mode, Prellball und Drama
+- Geschlechtsneutrale Erfolgsbezeichnungen
+- Das neue Design liegt getrennt in `css/teen-theme.css`; `css/style.css` bleibt als stabile Basis bestehen
+- Der Service-Worker-Cache wurde auf `chroniken-wissen-v0.1.1` angehoben; vorhandene Lernstände bleiben erhalten
 
 ## Inhalt
 - Lineare Gleichungssysteme (LGS) mit 10 Lernkapiteln, 50 Übungsaufgaben und 25 Begriffen
@@ -24,4 +31,4 @@ Reines HTML, CSS und JavaScript ohne externe Abhängigkeiten oder Server. Einsti
 Keine Anmeldung, kein Backend und keine Cloud-Synchronisierung. Lernstände sind ausschließlich im jeweiligen Browser gespeichert. Beim Löschen der Browserdaten können sie verloren gehen; eine Sicherung ist in der Anwendung möglich.
 
 ## Version
-0.1.0 – Erstveröffentlichung.
+0.1.1 – Jugendliches Design (2026-12-07), ohne Änderungen am Aufgabenkatalog oder Speicherformat.
